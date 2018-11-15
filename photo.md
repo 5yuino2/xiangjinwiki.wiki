@@ -1,7 +1,3 @@
-# 沙雕图片
-
-[2018.11.15](https://github.com/5yuino2/xiangjin/wiki/2018.11.15)
-
 ![fengmian](https://i.loli.net/2018/11/15/5bed739ee5fbd.jpg)
 
 ![fengmian](https://i.loli.net/2018/11/15/5bed74ed757eb.jpg)
